@@ -11,7 +11,7 @@ The environment in which we live is very unpredictable. There are thousands of v
 Nevertheless, we should strive to compliment the technologies we develop. In fact, our evolutionary design make us innately curious and motivated to solving problems, so why not leverage that power. After all, even the best AI doesn't have the capacity for flowing creativity, introspection and contextualization.  And given the the dynamics of a turbulent environment and the various factors applying adaptive models like MDL can help clarify the scope of the problem and optimize for better solutions and outcomes. 
 
 ### [Spatial Lens](https://github.com/jacrooty/jacrooty.github.io/wiki/Spatial-Lens)
-### Acuity Lens
+### [Acuity Lens](https://github.com/jacrooty/jacrooty.github.io/wiki/Acuity-Lens)
 ### [Temporal Lens](https://github.com/jacrooty/jacrooty.github.io/wiki/Temporal-Lens)
 ### Physical Lens
 ### Spectral Lens
