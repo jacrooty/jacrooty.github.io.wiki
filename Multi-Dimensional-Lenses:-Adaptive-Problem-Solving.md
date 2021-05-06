@@ -2,7 +2,7 @@ This is the Multi-dimensional Lenses project that applies a collection of thinki
 
 ### [Spatial Lens](https://github.com/jacrooty/jacrooty.github.io/wiki/Spatial-Lens)
 ### Acuity Lens
-### Temporal Lens
+### [Temporal Lens](https://github.com/jacrooty/jacrooty.github.io/wiki/Temporal-Lens)
 ### Physical Lens
 ### Spectral Lens
 ### Relational Lens
