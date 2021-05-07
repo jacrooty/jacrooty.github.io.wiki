@@ -20,7 +20,7 @@ As humans, our evolutionary design make us innately curious and motivated to sol
 ### [Spatial Lens](https://github.com/jacrooty/jacrooty.github.io/wiki/Spatial-Lens)
 ### [Acuity Lens](https://github.com/jacrooty/jacrooty.github.io/wiki/Acuity-Lens)
 ### [Temporal Lens](https://github.com/jacrooty/jacrooty.github.io/wiki/Temporal-Lens)
-### Property Lens
+### [Elemental Lens](https://github.com/jacrooty/jacrooty.github.io/wiki/Elemental-Lens)
 ### Spectral Lens
 ### Relational Lens
 ### Property Lens
