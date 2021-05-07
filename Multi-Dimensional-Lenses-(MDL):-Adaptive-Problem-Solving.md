@@ -1,6 +1,6 @@
 # Introduction
 
-This is the Multi-dimensional Lenses project that applies a collection of thinking models and modes when problem solving and applying critical analysis to any problem you encounter - whether is in the real world or pure cognitive exercise. You can think of it as flexible, creative and prescriptive way of thinking. There are 10 fundamental parts that make up this new model of thinking.
+This is the Multi-dimensional Lenses project that applies a collection of thinking models and modes when understanding the geometry and scope of the problem space. Understanding the problem space is the first step when attempting to perform a deep analysis before drawing any conclusions, prescribing specific treatments or taking actions. to any problem you encounter - whether is in the real world or pure cognitive exercise. You can think of it as flexible, creative and prescriptive way of thinking. There are 10 fundamental parts that make up this new model of thinking.
 
 The world is complex. We in an environment that is rapidly changing. This change is disproportionately fueled by the speed and volume of information being consumed and actions arising from that information can set off a cascade of other actions feeding the flywheel of information generation. 
 
