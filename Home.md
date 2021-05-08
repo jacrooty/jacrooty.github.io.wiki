@@ -1,4 +1,4 @@
-Here you will find information related to subjects of interest like epistemology, pedagogy, philosophy and economics. But but the bigger topic is this new problem-solving model which I coined as Multi-dimensional Lenses. 
+Here you will find information related to subjects of interest like epistemology, pedagogy, philosophy and economics. But but the bigger topic is this new problem-solving model for highly dynamic systems which I coined as Multi-dimensional Lenses. 
 
 # Outline
 ### Introduction - What is Multi-dimensional Lenses (MDL)
