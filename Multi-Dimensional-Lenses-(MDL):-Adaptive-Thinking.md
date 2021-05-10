@@ -22,10 +22,10 @@ As humans, our evolutionary design make us innately curious and motivated to sol
 ### [Temporal Lens](https://github.com/jacrooty/jacrooty.github.io/wiki/Temporal-Lens)
 ### [Elemental Lens](https://github.com/jacrooty/jacrooty.github.io/wiki/Elemental-Lens)
 ### [Spectral Lens](https://github.com/jacrooty/jacrooty.github.io/wiki/Spectral-Lens)
-### Relational Lens
+### [Relational Lens](https://github.com/jacrooty/jacrooty.github.io/wiki/Relational-Lens)
 ### Property Lens
 ### Risk Lens
-### Language Lens
+### Linguistic Lens
 ### Comparison Lens
 
 
