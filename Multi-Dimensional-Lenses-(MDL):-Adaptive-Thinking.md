@@ -15,7 +15,7 @@ The environment in which we live is very unpredictable. There are thousands of v
 Nevertheless, we should strive to compliment the technologies we develop, along with the classic and field tested problem solving models. 
 As humans, our evolutionary design make us innately curious and motivated to solving problems, so why not leverage that power. After all, even the best AI doesn't have the capacity for flowing creativity, introspection and contextualization.  And given the the dynamics of a turbulent environment and the various factors applying adaptive models like MDL can help frame and clarify the problem, then optimize for better solutions and likely outcomes. 
 
-## Lenses
+## Lens Types
 
 ### [Spatial Lens](https://github.com/jacrooty/jacrooty.github.io/wiki/Spatial-Lens)
 ### [Telescopic Lens](https://github.com/jacrooty/jacrooty.github.io/wiki/Telescopic-Lens)
