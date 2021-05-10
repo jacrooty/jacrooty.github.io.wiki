@@ -21,7 +21,7 @@ As humans, our evolutionary design make us innately curious and motivated to sol
 ### [Telescopic Lens](https://github.com/jacrooty/jacrooty.github.io/wiki/Telescopic-Lens)
 ### [Temporal Lens](https://github.com/jacrooty/jacrooty.github.io/wiki/Temporal-Lens)
 ### [Elemental Lens](https://github.com/jacrooty/jacrooty.github.io/wiki/Elemental-Lens)
-### Spectral Lens
+### [Spectral Lens](https://github.com/jacrooty/jacrooty.github.io/wiki/Spectral-Lens)
 ### Relational Lens
 ### Property Lens
 ### Risk Lens
