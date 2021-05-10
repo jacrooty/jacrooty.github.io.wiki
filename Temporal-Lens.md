@@ -3,3 +3,4 @@ Think of the temporal lens like a time machine. You can rewind and fast-forward 
 * Rewinding - looking back into the history, possibly as far back of the origins
 * Pausing - viewing in the present moment
 * Fast Forwarding - project out on possibilities based on the information that has already transpired. This can help look at the short term, but as you fast forward to far in advance, the view gets murkier and uncertain.
+* Playback - scrubbing through different time intervals in a historical timeline.
